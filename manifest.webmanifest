@@ -1,0 +1,17 @@
+{
+  "name": "Cell Biology Quiz",
+  "short_name": "Cell Bio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151f25",
+  "theme_color": "#151f25",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
